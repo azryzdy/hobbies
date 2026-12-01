@@ -1281,7 +1281,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Umar" id="uEkYC7JuCOBjctCHZX0U">
-    <mxGraphModel dx="2316" dy="726" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2593" dy="1052" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0g6hFQXNE55nwzumCWPD-0" />
         <mxCell id="0g6hFQXNE55nwzumCWPD-1" parent="0g6hFQXNE55nwzumCWPD-0" />
@@ -1632,6 +1632,9 @@
         </mxCell>
         <mxCell id="ZilBSkbhEoGg2TK_xip9-7" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Jareer bin Abdullah" vertex="1">
           <mxGeometry height="60" width="120" x="-1320" y="6470" as="geometry" />
+        </mxCell>
+        <mxCell id="ZilBSkbhEoGg2TK_xip9-8" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bani Nakh&#39;a&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="-1480" y="6590" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
