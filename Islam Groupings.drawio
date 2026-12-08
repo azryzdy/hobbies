@@ -1281,7 +1281,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Umar" id="uEkYC7JuCOBjctCHZX0U">
-    <mxGraphModel dx="2962" dy="909" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2445" dy="948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0g6hFQXNE55nwzumCWPD-0" />
         <mxCell id="0g6hFQXNE55nwzumCWPD-1" parent="0g6hFQXNE55nwzumCWPD-0" />
@@ -1483,8 +1483,11 @@
         <mxCell id="_IktJnPLSjU5ZKN041vB-9" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Abu Ubayda " vertex="1">
           <mxGeometry height="60" width="120" x="-485" y="6360" as="geometry" />
         </mxCell>
+        <mxCell id="5Z6wm7CLvdvWNeFxI39T-5" edge="1" parent="0g6hFQXNE55nwzumCWPD-1" source="_IktJnPLSjU5ZKN041vB-10" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="5Z6wm7CLvdvWNeFxI39T-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="_IktJnPLSjU5ZKN041vB-10" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ash&#39;as bin Qeis" vertex="1">
-          <mxGeometry height="60" width="120" x="-485" y="6460" as="geometry" />
+          <mxGeometry height="60" width="120" x="-365" y="6820" as="geometry" />
         </mxCell>
         <mxCell id="42yXCarwIyLlkgZ1-XbG-1" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Battle of Yarmuk" vertex="1">
           <mxGeometry height="80" width="480" x="-240" y="5140" as="geometry" />
@@ -1621,8 +1624,11 @@
         <mxCell id="ZilBSkbhEoGg2TK_xip9-1" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Salman bin Rabee&#39;a" vertex="1">
           <mxGeometry height="60" width="120" x="-1090" y="6250" as="geometry" />
         </mxCell>
+        <mxCell id="5Z6wm7CLvdvWNeFxI39T-6" edge="1" parent="0g6hFQXNE55nwzumCWPD-1" source="ZilBSkbhEoGg2TK_xip9-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="haRMP9myfKNRd0AwDHqm-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="ZilBSkbhEoGg2TK_xip9-2" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Hammal bin Malik&amp;nbsp;" vertex="1">
-          <mxGeometry height="60" width="120" x="-1270" y="6250" as="geometry" />
+          <mxGeometry height="60" width="120" x="-690" y="6640" as="geometry" />
         </mxCell>
         <mxCell id="ZilBSkbhEoGg2TK_xip9-3" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Abdullah bin AI Mu&#39;tim" vertex="1">
           <mxGeometry height="60" width="120" x="-1210" y="6360" as="geometry" />
@@ -1650,6 +1656,18 @@
         </mxCell>
         <mxCell id="kUkSbeEMT7SBB2BkD2K2-5" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Qeis bin Hubeira" vertex="1">
           <mxGeometry height="60" width="120" x="-560" y="6930" as="geometry" />
+        </mxCell>
+        <mxCell id="5Z6wm7CLvdvWNeFxI39T-3" edge="1" parent="0g6hFQXNE55nwzumCWPD-1" source="5Z6wm7CLvdvWNeFxI39T-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="5Z6wm7CLvdvWNeFxI39T-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5Z6wm7CLvdvWNeFxI39T-1" parent="0g6hFQXNE55nwzumCWPD-1" style="whiteSpace=wrap;html=1;rounded=0;fontStyle=1" value="Tribe of Bajila/Bajeela" vertex="1">
+          <mxGeometry height="60" width="120" x="-1500" y="6840" as="geometry" />
+        </mxCell>
+        <mxCell id="5Z6wm7CLvdvWNeFxI39T-2" parent="0g6hFQXNE55nwzumCWPD-1" style="whiteSpace=wrap;html=1;rounded=0;fontStyle=1" value="Jareer bin Abdullah " vertex="1">
+          <mxGeometry height="60" width="120" x="-1500" y="6940" as="geometry" />
+        </mxCell>
+        <mxCell id="5Z6wm7CLvdvWNeFxI39T-4" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Tribe of Kinda" vertex="1">
+          <mxGeometry height="60" width="120" x="-360" y="6940" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
