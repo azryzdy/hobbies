@@ -1281,7 +1281,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Umar" id="uEkYC7JuCOBjctCHZX0U">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2215" dy="693" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0g6hFQXNE55nwzumCWPD-0" />
         <mxCell id="0g6hFQXNE55nwzumCWPD-1" parent="0g6hFQXNE55nwzumCWPD-0" />
@@ -1695,6 +1695,9 @@
         </mxCell>
         <mxCell id="gOL8nfgZSLZvez-zXnNB-8" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Qa&#39;qa bin Amr&amp;nbsp;" vertex="1">
           <mxGeometry height="60" width="120" x="-605" y="6070" as="geometry" />
+        </mxCell>
+        <mxCell id="NDYhl_6anMaZnhLfzuIT-0" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Buzurjmihr" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="6710" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
