@@ -1714,6 +1714,21 @@
         <mxCell id="IicSpkVl0DWWZYht45iN-3" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Khusrau Shanum" vertex="1">
           <mxGeometry height="60" width="120" x="410" y="6710" as="geometry" />
         </mxCell>
+        <mxCell id="IicSpkVl0DWWZYht45iN-8" edge="1" parent="0g6hFQXNE55nwzumCWPD-1" source="IicSpkVl0DWWZYht45iN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IicSpkVl0DWWZYht45iN-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IicSpkVl0DWWZYht45iN-4" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bani Fazara" vertex="1">
+          <mxGeometry height="60" width="120" x="-1500" y="7160" as="geometry" />
+        </mxCell>
+        <mxCell id="IicSpkVl0DWWZYht45iN-5" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sa&#39;d bin Umeila&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="-1500" y="7270" as="geometry" />
+        </mxCell>
+        <mxCell id="IicSpkVl0DWWZYht45iN-7" edge="1" parent="0g6hFQXNE55nwzumCWPD-1" source="IicSpkVl0DWWZYht45iN-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IicSpkVl0DWWZYht45iN-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IicSpkVl0DWWZYht45iN-6" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="tribe of Ghatfan&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="-1500" y="7060" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
