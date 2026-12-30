@@ -1281,7 +1281,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Umar" id="uEkYC7JuCOBjctCHZX0U">
-    <mxGraphModel dx="2596" dy="1206" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2445" dy="940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0g6hFQXNE55nwzumCWPD-0" />
         <mxCell id="0g6hFQXNE55nwzumCWPD-1" parent="0g6hFQXNE55nwzumCWPD-0" />
@@ -1697,10 +1697,22 @@
           <mxGeometry height="60" width="120" x="-605" y="6070" as="geometry" />
         </mxCell>
         <mxCell id="NDYhl_6anMaZnhLfzuIT-0" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Buzurjmihr" vertex="1">
-          <mxGeometry height="60" width="120" x="490" y="6710" as="geometry" />
+          <mxGeometry height="60" width="120" x="580" y="6710" as="geometry" />
         </mxCell>
         <mxCell id="NDYhl_6anMaZnhLfzuIT-1" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Abu Mihjan" vertex="1">
           <mxGeometry height="60" width="120" x="-1180" y="6860" as="geometry" />
+        </mxCell>
+        <mxCell id="IicSpkVl0DWWZYht45iN-0" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Hilal bin Ullafa " vertex="1">
+          <mxGeometry height="60" width="120" x="-1170" y="6970" as="geometry" />
+        </mxCell>
+        <mxCell id="IicSpkVl0DWWZYht45iN-1" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Hormuzan" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="6710" as="geometry" />
+        </mxCell>
+        <mxCell id="IicSpkVl0DWWZYht45iN-2" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Qarin" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="6710" as="geometry" />
+        </mxCell>
+        <mxCell id="IicSpkVl0DWWZYht45iN-3" parent="0g6hFQXNE55nwzumCWPD-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Khusrau Shanum" vertex="1">
+          <mxGeometry height="60" width="120" x="410" y="6710" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
